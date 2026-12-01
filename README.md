@@ -25,6 +25,9 @@ Chalets booking app
 - https://play.google.com/store/apps/details?id=com.user.grande_beach&hl=en 
 - https://apps.apple.com/eg/app/grande-beach/id6802722607
 
+Lzel 
+-https://apps.apple.com/us/app/lzel/id6753579262
+
    What I worked on
 
-Across these projects, my work included Flutter development, API integration, UI implementation, real-time features, geolocation and tracking, business logic, debugging, testing, and preparing apps for release.
+Across these projects, my responsibilities extended beyond Flutter development and UI implementation to include contributing to system design, defining feature workflows and business logic based on each project's specific business requirements, and translating those requirements into scalable mobile solutions. I worked extensively with REST API integration, Supabase, PostgreSQL, Shopify Storefront APIs, dynamic UI implementation, real-time features, geolocation and tracking, state management, debugging, testing, and preparing applications for production release.
